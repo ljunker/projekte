@@ -5,7 +5,7 @@ import * as T from 'three';
 import { RoundedBoxGeometry } from './vendor/RoundedBoxGeometry.js';
 
 export const FARBE = {
-  gehaeuse: '#c4122f', knopf: '#fbf3f1', schrift: '#fbf3f1', schwarz: '#17151a',
+  gehaeuse: '#242228', knopf: '#ffcf3d', schrift: '#ffcf3d', schwarz: '#17151a',
   zinn: '#d5d9dd', gold: '#d9a83a', akku: '#2b57a5', kapton: '#d88f1f', relaisAn: '#ff7fa6',
 };
 const basis = new URL('./modell/', import.meta.url);

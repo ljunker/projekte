@@ -9,11 +9,11 @@ const KONTAKTADRESSE = 'remoty@kryptikk.de';
 
 // ---- Farbbeispiele: Gehäuse, Knopf (auch Schriftzug)
 const FARBEN = [
+  { name: 'Nachtschwarz', mit: 'gelbem Knopf', gehaeuse: '#242228', knopf: '#ffcf3d' },
   { name: 'Kirschrot', mit: 'weißem Knopf', gehaeuse: '#c4122f', knopf: '#fbf3f1' },
   { name: 'Kobaltblau', mit: 'orangem Knopf', gehaeuse: '#1f45b4', knopf: '#ff6f2e' },
   { name: 'Tannengrün', mit: 'rosa Knopf', gehaeuse: '#1c5a41', knopf: '#f7a9bd' },
   { name: 'Kreideweiß', mit: 'rotem Knopf', gehaeuse: '#f3ebe7', knopf: '#c4122f' },
-  { name: 'Nachtschwarz', mit: 'gelbem Knopf', gehaeuse: '#242228', knopf: '#ffcf3d' },
 ];
 let farbe = FARBEN[0], beiFarbe = () => {};
 function waehle(f) {
